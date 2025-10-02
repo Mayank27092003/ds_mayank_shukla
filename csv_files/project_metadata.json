@@ -1,0 +1,32 @@
+{
+    "project_name": "Hyperliquid Cryptocurrency Trading Sentiment Analysis",
+    "author_name": "Mayank Shukla",
+    "completion_date": "2025-10-02",
+    "analysis_category": "Advanced Machine Learning and Quantitative Finance",
+    "dataset_size": 15360,
+    "model_performance_metrics": {
+        "best_algorithm": "RandomForest",
+        "best_roc_auc_score": 0.8309,
+        "total_models_trained": 5,
+        "models_list": [
+            "Baseline",
+            "LogisticRegression",
+            "RandomForest",
+            "GradientBoosting",
+            "XGBoost"
+        ]
+    },
+    "technology_stack": [
+        "Python 3.8+",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "XGBoost",
+        "Plotly",
+        "Matplotlib",
+        "Seaborn",
+        "Statistical Analysis"
+    ],
+    "business_impact_assessment": "High - Direct algorithmic trading strategy implications",
+    "technical_complexity": "Advanced - Multi-algorithm ML with time-series validation"
+}

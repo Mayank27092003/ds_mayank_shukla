@@ -1,0 +1,6 @@
+Model,ROC_AUC,Status
+Baseline,0.5,Success
+LogisticRegression,0.7619407373527826,Success
+RandomForest,0.8308569360693703,Success
+GradientBoosting,0.8274960513767092,Success
+XGBoost,0.8232731919577504,Success

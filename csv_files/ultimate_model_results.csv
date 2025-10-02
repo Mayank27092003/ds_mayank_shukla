@@ -1,0 +1,3 @@
+Model,ROC_AUC,Status
+Baseline,0.5,Success
+RandomForest,0.8328202531391085,Success
